@@ -1,0 +1,18 @@
+{
+ "name": "vqa_paligemma2_3b_s779",
+ "model": "google/paligemma2-3b-pt-224",
+ "revision": "96eeb174da13ca1a2b247e4d0867436296c36420",
+ "mode": "lora",
+ "seed": 779,
+ "lr": 0.0002,
+ "eff_batch": 8,
+ "micro": 1,
+ "accum": 8,
+ "steps": 3000,
+ "short": 1000,
+ "gc": true,
+ "trainable_params": 20766720,
+ "dtypes": [
+  "torch.float32"
+ ]
+}

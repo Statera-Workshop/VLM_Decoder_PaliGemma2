@@ -1,0 +1,8 @@
+VLM_Decoder_PaliGemma2
+Copyright 2026 Statera Working Group (PAI-SG).
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+Third-party components and their licences are listed in THIRD_PARTY.md and licenses/.
+
+The released weights are Model Derivatives of Gemma (PaliGemma 2).
+Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms

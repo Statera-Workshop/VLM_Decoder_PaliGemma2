@@ -1,0 +1,10 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms
+
+The fine-tuned weights released with this repository (socvqa_paligemma*.safetensors) are Model Derivatives of
+PaliGemma 2 (google/paligemma2-3b-pt-224), a Gemma model. Their use, reproduction, modification and distribution are
+subject to the Gemma Terms of Use (https://ai.google.dev/gemma/terms), including the use restrictions of Section 3.2
+and the Gemma Prohibited Use Policy (https://ai.google.dev/gemma/prohibited_use_policy). These restrictions are an
+enforceable condition of using the released weights, and anyone who redistributes them must pass on this notice, the
+use restrictions and a copy of the Gemma Terms of Use.
+
+The code and documentation of this repository are licensed separately under Apache-2.0 (LICENSE).
